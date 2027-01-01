@@ -1,4 +1,4 @@
-# BigStorageMod for Scavland
+# BigStorageMod for Scavland v0.9.xx
 
 A lightweight, configurable quality-of-life mod for **Scavland** that expands stash space, increases player backpack capacity, raises item stack limits, and allows stacking empty gun attachments.
 
