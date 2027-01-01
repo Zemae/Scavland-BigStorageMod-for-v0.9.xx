@@ -45,6 +45,9 @@ A lightweight, configurable quality-of-life mod for **Scavland** that expands st
 > - Items placed outside vanilla stash bounds are auto-repacked if space exists, or dropped on the ground if the vanilla grid is full.
 > - **Recommended steps**: Launch the game with the mod enabled, manually unstack/split all stacked attachments (`count > 1`) and move overflow items back into vanilla grid bounds, save, exit, then run `Uninstall_Restore.bat` (or verify game files on Steam).
 
+> - > **Compatibility / 适用版本**: Built & tested for **Scavland v0.9.23 (Experimental)**  
+> *(Uses dynamic IL patching — usually still works across minor game updates; just re-run `Install_Mod.bat` after Steam updates.)*
+
 ---
 
 ## 中文说明
@@ -63,3 +66,5 @@ A lightweight, configurable quality-of-life mod for **Scavland** that expands st
 
 > [!WARNING]
 > **卸载前必看**：请先开着 MOD 进游戏，把所有**堆叠数量 > 1 的枪械配件**手动拆分/装枪/卖掉，并尽量把超出原版格子的物品移回原版范围，保存后再退出卸载；否则原版空位不足时拆开的堆叠配件会直接丢失，超格物品会掉在地上。
+
+> **适用版本**：基于 **Scavland v0.9.23 (Experimental)** 编译与实测（采用动态 IL 注入，通常也兼容相邻小版本；游戏更新后重新双击一次 `Install_Mod.bat` 即可）。
