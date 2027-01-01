@@ -45,7 +45,7 @@ A lightweight, configurable quality-of-life mod for **Scavland** that expands st
 > - Items placed outside vanilla stash bounds are auto-repacked if space exists, or dropped on the ground if the vanilla grid is full.
 > - **Recommended steps**: Launch the game with the mod enabled, manually unstack/split all stacked attachments (`count > 1`) and move overflow items back into vanilla grid bounds, save, exit, then run `Uninstall_Restore.bat` (or verify game files on Steam).
 
-> - > **Compatibility / 适用版本**: Built & tested for **Scavland v0.9.23 (Experimental)**  
+> - > **Compatibility**: Built & tested for **Scavland v0.9.23 (Experimental)**  
 > *(Uses dynamic IL patching — usually still works across minor game updates; just re-run `Install_Mod.bat` after Steam updates.)*
 
 ---
